@@ -2,695 +2,437 @@
 <html lang="vi">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Trà Hấu Hấu — Trà Trái Cây, Trà Sữa &amp; Ăn Vặt · Zalo 0937.400.444</title>
-  <meta name="description" content="Trà Hấu Hấu (Zalo 0937.400.444): Trà trái cây tươi, trà sữa kem trứng, sữa tươi kem muối, nước ép dưa hấu, sữa chua và ăn vặt. Xem thực đơn 116 món, combo nhóm và đặt nhanh.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trà Hấu Hấu — Trà Trái Cây, Trà Sữa &amp; Ăn Vặt · Đặt Hàng Online</title>
+  <meta name="description" content="Trà Hấu Hấu (Zalo 0937.400.444): Trà trái cây tươi, trà sữa kem trứng, sữa tươi kem muối, nước ép dưa hấu, sữa chua và ăn vặt. Đặt hàng online, nhận tại quầy hoặc giao tận nơi.">
+  <meta name="theme-color" content="#fff6ec">
   <link rel="icon" type="image/jpeg" href="./assets/logo-hau-hau.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./styles.css">
 </head>
-<body class="p-home">
-  <a class="skip" href="#main">Bỏ qua tới nội dung</a>
+<body>
+  <div class="progress" id="scrollProgress" aria-hidden="true"></div>
+  <a class="skip" href="#main">Bỏ qua, tới nội dung</a>
 
-  <!-- Dải thông báo trên cùng -->
-  <div class="strip">
-    <div class="wrap">
-      <p>
-        <svg class="ico i16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"></path></svg>
-        <span>Trà Hấu Hấu mở cửa <b>09:00 – 22:00</b> · Đồng giá từ <b>20k/ly</b> · Up Size L <b>+10k</b></span>
-      </p>
-      <a href="#thuc-don">Xem 116 món ngay →</a>
-    </div>
-  </div>
-
-  <!-- Thanh điều hướng dính -->
-  <header class="top">
-    <div class="bar">
-      <a class="logo" href="#top" aria-label="Trà Hấu Hấu – trang chủ">
-        <span class="logo-avatar"><img src="./assets/logo-hau-hau.jpg" alt="Logo cô gái Trà Hấu Hấu"></span>
-        <span class="logo-name"><b>Trà Hấu Hấu</b><small>Tươi mát mỗi ngày</small></span>
+  <header class="site-hd" id="top">
+    <div class="wrap hd-in">
+      <a class="logo" href="#top" aria-label="Trà Hấu Hấu - trang chủ">
+        <span class="logo-row">
+          <img src="./assets/logo-hau-hau.jpg" alt="Logo cô gái Trà Hấu Hấu" class="logo-pic">
+          <span class="logo-txt">
+            <span>Trà Hấu Hấu</span>
+            <small>Trà tươi · Trà sữa · Ăn vặt</small>
+          </span>
+        </span>
       </a>
 
-      <nav class="menu" aria-label="Menu chính">
-        <div class="has-mega">
-          <a href="#bo-suu-tap">Thực đơn ▾</a>
-          <div class="mega">
-            <div class="mega-in">
-              <a href="#thuc-don" data-cat-jump="tra-trai-cay"><img src="./assets/tra-trai-cay.jpg" alt="Trà Trái Cây"><b>Trà Trái Cây Tươi (17 món)</b><small>từ 20.000đ</small></a>
-              <a href="#thuc-don" data-cat-jump="tra-sua"><img src="./assets/tra-sua-kem.jpg" alt="Trà Sữa &amp; Flan"><b>Trà Sữa &amp; Chè Flan (16 món)</b><small>từ 20.000đ</small></a>
-              <a href="#thuc-don" data-cat-jump="sua-tuoi-latte"><img src="./assets/tra-sua-kem.jpg" alt="Sữa Tươi &amp; Latte"><b>Sữa Tươi · Cacao · Latte</b><small>từ 20.000đ</small></a>
-              <a href="#thuc-don" data-cat-jump="nuoc-ep-sua-chua"><img src="./assets/nuoc-ep-dua-hau.jpg" alt="Nước Ép &amp; Sữa Chua"><b>Nước Ép &amp; Sữa Chua (22 món)</b><small>từ 20.000đ</small></a>
-              <a href="#thuc-don" data-cat-jump="an-vat"><img src="./assets/an-vat-combo.jpg" alt="Ăn Vặt Hấu Hấu"><b>Ăn Vặt &amp; Combo Chiên</b><small>từ 10.000đ</small></a>
-            </div>
-          </div>
-        </div>
-        <a href="#noi-bat">Bán chạy</a>
-        <a href="#bang-gia">Combo nhóm</a>
-        <a href="#thuc-don">Tất cả món</a>
-        <a href="#quy-trinh">Pha chế</a>
-        <a href="#hoi-dap">Hỏi đáp</a>
-        <a href="#lien-he">Liên hệ</a>
+      <nav class="nav" aria-label="Menu chính">
+        <a href="#cau-chuyen">Câu chuyện</a>
+        <a href="#thuc-don">Thực đơn</a>
+        <a href="#khong-gian">Hình ảnh</a>
+        <a href="#dat-hang">Đặt hàng</a>
       </nav>
 
-      <div class="bar-r">
-        <button type="button" class="ibtn" id="openOriginalMenuBtn" aria-label="Xem ảnh menu gốc" title="Xem menu gốc">
-          <svg class="ico i20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><path d="m21 15-5-5L5 21"></path></svg>
-        </button>
-        <a class="hot" href="tel:0937400444">
-          <svg class="ico i18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-          <span>0937.400.444</span>
+      <div class="hd-cta">
+        <a class="hd-tel" href="tel:0937400444">
+          <svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          0937.400.444
         </a>
-        <a class="btn btn-gold" href="https://zalo.me/0937400444" target="_blank" rel="noopener">Đặt Zalo</a>
-        <button type="button" class="burger" id="burgerBtn" aria-label="Mở menu" aria-expanded="false">
-          <svg class="ico i24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>
+        <button type="button" class="cart-btn" id="openCartBtn" aria-label="Giỏ hàng">
+          <svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><path d="M3 6h18"></path><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+          <span class="cart-n" id="headerCartCount" hidden>0</span>
         </button>
+        <a class="btn btn-primary btn-sm hd-order" href="#thuc-don">Đặt hàng</a>
+        <button type="button" class="burger" id="burgerBtn" aria-label="Mở menu" aria-expanded="false"><i></i></button>
       </div>
     </div>
   </header>
 
-  <!-- Mobile Drawer -->
-  <div class="drawer" id="drawer" hidden>
-    <div class="drawer-top">
-      <div class="logo">
-        <span class="logo-avatar"><img src="./assets/logo-hau-hau.jpg" alt="Trà Hấu Hấu"></span>
-        <span class="logo-name"><b>Trà Hấu Hấu</b></span>
-      </div>
-      <button type="button" class="drawer-x" id="drawerCloseBtn" aria-label="Đóng menu">✕</button>
-    </div>
-    <nav aria-label="Menu điện thoại">
-      <a href="#bo-suu-tap" data-drawer-close>5 Nhóm Đồ Uống</a>
-      <a href="#noi-bat" data-drawer-close>Món Bán Chạy</a>
-      <a href="#bang-gia" data-drawer-close>Combo Nhóm Theo Khách</a>
-      <a href="#thuc-don" data-drawer-close>Thực Đơn 116 Món</a>
-      <a href="#quy-trinh" data-drawer-close>Quy Trình Pha Chế</a>
-      <a href="#hoi-dap" data-drawer-close>Hỏi Đáp</a>
-    </nav>
-    <a class="btn btn-gold" href="https://zalo.me/0937400444" target="_blank" rel="noopener">Nhắn Zalo 0937.400.444</a>
-    <button type="button" class="btn btn-line-l" id="drawerMenuImgBtn">Xem ảnh menu gốc</button>
+  <div class="drawer" id="drawer" aria-label="Menu">
+    <a href="#cau-chuyen" data-drawer-link>Câu chuyện</a>
+    <a href="#thuc-don" data-drawer-link>Thực đơn (116 món)</a>
+    <a href="#khong-gian" data-drawer-link>Hình ảnh</a>
+    <a href="#dat-hang" data-drawer-link>Đặt hàng</a>
+    <button type="button" class="drawer-link-btn" id="drawerMenuImgBtn">Xem menu gốc</button>
+    <a class="btn btn-primary" href="#thuc-don" data-drawer-link>Đặt hàng ngay</a>
   </div>
 
   <main id="main">
-    <!-- Hero + Vé Đặt Nhanh (Ticket) -->
-    <section class="hero" id="top">
+    <!-- Hero -->
+    <section class="hero">
       <div class="hero-bg">
-        <img src="./assets/hero-drinks.jpg" alt="Trà Đào, Nước Ép Dưa Hấu và Sữa Tươi Trân Châu tại Trà Hấu Hấu" fetchpriority="high">
+        <img src="./assets/hero-drinks.jpg" alt="Ba ly trà đào, nước ép dưa hấu và sữa tươi trân châu tại Trà Hấu Hấu" width="1920" height="1280" fetchpriority="high">
       </div>
-      <div class="wrap hero-g">
-        <div class="hero-t">
-          <p class="hero-eye">Trà Hấu Hấu · Đồ uống tươi mát &amp; Ăn vặt mỗi ngày</p>
-          <h1>
-            <span class="hl">Ly trà</span>
-            <span class="hl"><em>tươi mát</em></span>
-            <span class="hl">trọn vị</span>
-          </h1>
-          <p class="hero-p">
-            Trà trái cây, trà sữa kem trứng, sữa tươi kem muối, nước ép dưa hấu, sữa chua và combo ăn vặt nóng giòn. Pha mới từng ly theo đúng gu đường, đá của bạn.
-          </p>
-          <ul class="hero-stats">
-            <li><b>116+</b><span>món đồ uống &amp; ăn vặt</span></li>
-            <li><b>20k</b><span>đồng giá nhiều món</span></li>
-            <li><b>100%</b><span>trái cây &amp; kem pha mới</span></li>
-          </ul>
+      <div class="wrap hero-in">
+        <span class="eyebrow">Trà Hấu Hấu · Zalo 0937.400.444</span>
+        <h1 class="h1">Trà trái cây &amp; <em>trà sữa mới</em>, ly nào cũng tươi</h1>
+        <p class="lead">Hơn 116 món từ trà trái cây thanh mát, sữa tươi kem trứng dừa nướng, nước ép dưa hấu đến combo chiên thập cẩm. Tự chọn size, đường, đá, topping và đặt hàng online.</p>
+        <div class="hero-btns">
+          <a class="btn btn-primary" href="#thuc-don">Đặt hàng ngay</a>
+          <a class="btn btn-ghost" href="tel:0937400444">Gọi 0937.400.444</a>
+          <button type="button" class="btn btn-ghost" id="openOriginalMenuBtn">Xem menu gốc</button>
         </div>
-
-        <!-- Phiếu đặt nhanh mô phỏng Ticket -->
-        <form class="ticket" id="quickTicketForm">
-          <div class="tk-top">
-            <span>✦ Phiếu đặt nhanh</span>
-            <small>Zalo 0937.400.444</small>
+      </div>
+      <div class="info">
+        <div class="wrap">
+          <div>
+            <svg class="ico" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg>
+            <span><b>Giờ mở cửa</b>09:00–22:00 mỗi ngày</span>
           </div>
-          <label class="tf">
-            <span>Chọn nhóm món</span>
-            <select id="tkCategory">
-              <option value="Trà Trái Cây">Trà Trái Cây (từ 20k)</option>
-              <option value="Trà Sữa &amp; Kem Trứng" selected>Trà Sữa &amp; Kem Trứng (20k–25k)</option>
-              <option value="Sữa Tươi · Cacao · Latte">Sữa Tươi · Cacao · Latte (20k–25k)</option>
-              <option value="Nước Ép &amp; Sữa Chua">Nước Ép Dưa Hấu &amp; Sữa Chua (20k–25k)</option>
-              <option value="Combo Chiên &amp; Bánh Tráng">Combo Chiên &amp; Bánh Tráng (10k–100k)</option>
-            </select>
-          </label>
-          <div class="tf2">
-            <label class="tf">
-              <span>Số lượng ly/phần</span>
-              <input type="number" id="tkQty" min="1" max="100" value="2">
-            </label>
-            <label class="tf">
-              <span>Size ly</span>
-              <select id="tkSize">
-                <option value="Size M">Size M (Chuẩn)</option>
-                <option value="Up Size L (+10k)">Up Size L (+10k)</option>
-              </select>
-            </label>
+          <div>
+            <svg class="ico" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+            <span><b>Đặt qua Zalo</b><a href="https://zalo.me/0937400444" target="_blank" rel="noopener">zalo.me/0937400444</a></span>
           </div>
-          <label class="tf">
-            <span>Ghi chú vị / đường / đá / topping</span>
-            <input type="text" id="tkNote" placeholder="VD: 1 Trà Đào ít đá, 1 Sữa Tươi Kem Trứng + Flan">
-          </label>
-          <button class="btn btn-gold btn-big" type="submit">Gửi đơn qua Zalo →</button>
-          <p class="tk-note">Sao chép nhanh tin nhắn &amp; mở Zalo 0937.400.444 (mở cửa 09:00–22:00).</p>
-        </form>
-      </div>
-    </section>
-
-    <!-- Băng chữ chạy Marquee -->
-    <div class="ticker" aria-hidden="true">
-      <div>
-        <span>Trà Đào 20k</span><span>✦</span>
-        <span>Trà Dưa Hấu Vải 25k</span><span>✦</span>
-        <span>Sữa Tươi Kem Trứng Dừa Nướng</span><span>✦</span>
-        <span>Nước Ép Dưa Hấu</span><span>✦</span>
-        <span>Sữa Chua Việt Quất</span><span>✦</span>
-        <span>Bạc Xỉu Kem Trứng</span><span>✦</span>
-        <span>Combo Chiên Thập Cẩm</span><span>✦</span>
-        <span>Bánh Tráng Chấm Bơ 10k</span><span>✦</span>
-        <span>Trà Đào 20k</span><span>✦</span>
-        <span>Trà Dưa Hấu Vải 25k</span><span>✦</span>
-        <span>Sữa Tươi Kem Trứng Dừa Nướng</span><span>✦</span>
-        <span>Nước Ép Dưa Hấu</span><span>✦</span>
-        <span>Sữa Chua Việt Quất</span><span>✦</span>
-        <span>Bạc Xỉu Kem Trứng</span><span>✦</span>
-        <span>Combo Chiên Thập Cẩm</span><span>✦</span>
-        <span>Bánh Tráng Chấm Bơ 10k</span><span>✦</span>
-      </div>
-    </div>
-
-    <!-- 5 Poster Nhóm Đồ Uống (01 - 05) -->
-    <section class="sec" id="bo-suu-tap">
-      <div class="wrap">
-        <header class="sh">
-          <h2>Năm nhóm <em>hương vị</em> chủ đạo</h2>
-          <p>Chạm vào từng poster để xem danh sách món, mức giá khởi điểm và tùy chọn đi kèm.</p>
-          <a class="more" href="#thuc-don">Tất cả 116 món →</a>
-        </header>
-        <ol class="posters">
-          <li>
-            <a href="#thuc-don" data-cat-jump="tra-trai-cay">
-              <figure><img src="./assets/tra-trai-cay.jpg" alt="Trà Trái Cây Tươi" loading="lazy"></figure>
-              <span class="po-no">01</span>
-              <div class="po-b">
-                <h3>Trà Trái Cây Tươi</h3>
-                <p>17 hương vị giải nhiệt</p>
-                <span class="po-price">từ <b>20k</b></span>
-              </div>
-            </a>
-          </li>
-          <li>
-            <a href="#thuc-don" data-cat-jump="tra-sua">
-              <figure><img src="./assets/tra-sua-kem.jpg" alt="Trà Sữa &amp; Chè Flan" loading="lazy"></figure>
-              <span class="po-no">02</span>
-              <div class="po-b">
-                <h3>Trà Sữa &amp; Chè Flan</h3>
-                <p>16 món · Kem trứng, kem muối</p>
-                <span class="po-price">từ <b>20k</b></span>
-              </div>
-            </a>
-          </li>
-          <li>
-            <a href="#thuc-don" data-cat-jump="sua-tuoi-latte">
-              <figure><img src="./assets/tra-sua-kem.jpg" alt="Sữa Tươi, Cacao &amp; Oreo" loading="lazy"></figure>
-              <span class="po-no">03</span>
-              <div class="po-b">
-                <h3>Sữa Tươi · Cacao · Oreo</h3>
-                <p>26 món béo mịn thơm lừng</p>
-                <span class="po-price">từ <b>20k</b></span>
-              </div>
-            </a>
-          </li>
-          <li>
-            <a href="#thuc-don" data-cat-jump="nuoc-ep-sua-chua">
-              <figure><img src="./assets/nuoc-ep-dua-hau.jpg" alt="Nước Ép &amp; Sữa Chua" loading="lazy"></figure>
-              <span class="po-no">04</span>
-              <div class="po-b">
-                <h3>Nước Ép &amp; Sữa Chua</h3>
-                <p>22 món tươi ngon mỗi ngày</p>
-                <span class="po-price">từ <b>20k</b></span>
-              </div>
-            </a>
-          </li>
-          <li>
-            <a href="#thuc-don" data-cat-jump="an-vat">
-              <figure><img src="./assets/an-vat-combo.jpg" alt="Ăn Vặt Hấu Hấu" loading="lazy"></figure>
-              <span class="po-no">05</span>
-              <div class="po-b">
-                <h3>Ăn Vặt Hấu Hấu</h3>
-                <p>16 món chiên &amp; bánh tráng</p>
-                <span class="po-price">từ <b>10k</b></span>
-              </div>
-            </a>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- Dải Nổi Bật Signature (giống khối .tet) -->
-    <section class="tet">
-      <div class="wrap tet-g">
-        <figure class="tet-pic">
-          <img src="./assets/nuoc-ep-dua-hau.jpg" alt="Nước Ép Dưa Hấu và Trà Dưa Hấu Vải đặc sản Trà Hấu Hấu" loading="lazy">
-          <figcaption>
-            <b>20k</b>
-            <span>đồng giá hàng chục món tươi mỗi ngày</span>
-          </figcaption>
-        </figure>
-        <div class="tet-t">
-          <p class="eyebrow">Signature &amp; Theo Mùa</p>
-          <h2>Trà Dưa Hấu Vải: <em>món tủ</em> giải nhiệt cực đã</h2>
-          <p>Dưa hấu đỏ ngọt lịm ép tươi mỗi ngày kết hợp vải thiều mọng nước, trà dâu tằm và trà trái cây theo mùa. Up Size L chỉ thêm 10k uống thoải mái cả buổi.</p>
-          <ul class="wk">
-            <li class="ok"><b>Trà Trái Cây</b><span>20k – 25k</span></li>
-            <li class="mid"><b>Kem Trứng / Muối</b><span>25k – 30k</span></li>
-            <li class="ok"><b>Nước Ép · Sữa Chua</b><span>20k – 25k</span></li>
-            <li class="mid"><b>Bánh Tráng · Chiên</b><span>10k – 100k</span></li>
-          </ul>
-          <div class="btns">
-            <a class="btn btn-gold" href="#thuc-don">Khám phá thực đơn →</a>
-            <button type="button" class="btn btn-line-l" id="featureMenuImgBtn">Xem ảnh menu gốc</button>
+          <div>
+            <svg class="ico" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            <span><b>Gọi đặt hàng</b><a href="tel:0937400444">0937.400.444</a></span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Mosaic Grid (5 món bán chạy nhất) -->
-    <section class="sec sec-cases" id="noi-bat">
+    <!-- USP 3 cột -->
+    <section class="usp" aria-label="Ưu điểm">
       <div class="wrap">
-        <header class="sh">
-          <h2>Những món <em>bán chạy nhất</em></h2>
-          <p>Năm hương vị được khách quen Trà Hấu Hấu gọi nhiều nhất mỗi ngày.</p>
-          <a class="more" href="#thuc-don">Xem toàn bộ menu →</a>
-        </header>
-        <div class="mosaic">
-          <article class="work work-big" data-spotlight="tra-dua-hau-vai">
-            <a href="#spotlight">
-              <figure><img src="./assets/tra-trai-cay.jpg" alt="Trà Dưa Hấu Vải" loading="lazy"></figure>
-              <span class="work-n">25.000đ · Đặc sản</span>
-              <div class="work-b">
-                <small>Trà Trái Cây</small>
-                <h3>Trà Dưa Hấu Vải &amp; Trà Đào</h3>
-                <p>Thanh mát từ dưa hấu đỏ ngọt lịm và đào miếng giòn thơm</p>
-              </div>
-            </a>
-          </article>
-          <article class="work" data-spotlight="st-kem-trung-dua-nuong">
-            <a href="#spotlight">
-              <figure><img src="./assets/tra-sua-kem.jpg" alt="Sữa Tươi Kem Trứng Dừa Nướng" loading="lazy"></figure>
-              <span class="work-n">20.000đ</span>
-              <div class="work-b">
-                <small>Sữa Tươi</small>
-                <h3>Sữa Tươi Kem Trứng Dừa Nướng</h3>
-                <p>Kem trứng béo mịn phủ dừa nướng giòn thơm</p>
-              </div>
-            </a>
-          </article>
-          <article class="work" data-spotlight="ts-kem-muoi">
-            <a href="#spotlight">
-              <figure><img src="./assets/tra-sua-kem.jpg" alt="Trà Sữa Kem Muối" loading="lazy"></figure>
-              <span class="work-n">25.000đ</span>
-              <div class="work-b">
-                <small>Trà Sữa</small>
-                <h3>Trà Sữa Kem Muối</h3>
-                <p>Vị mặn nhẹ cân bằng độ ngọt béo</p>
-              </div>
-            </a>
-          </article>
-          <article class="work" data-spotlight="sc-viet-quat">
-            <a href="#spotlight">
-              <figure><img src="./assets/sua-chua-soda.jpg" alt="Sữa Chua Việt Quất" loading="lazy"></figure>
-              <span class="work-n">20.000đ</span>
-              <div class="work-b">
-                <small>Sữa Chua Lắc</small>
-                <h3>Sữa Chua Việt Quất</h3>
-                <p>Chua ngọt thanh mát giải nhiệt</p>
-              </div>
-            </a>
-          </article>
-          <article class="work" data-spotlight="combo-chien-thap-cam">
-            <a href="#spotlight">
-              <figure><img src="./assets/an-vat-combo.jpg" alt="Combo Chiên Thập Cẩm" loading="lazy"></figure>
-              <span class="work-n">50k / 70k / 100k</span>
-              <div class="work-b">
-                <small>Ăn Vặt Hấu Hấu</small>
-                <h3>Combo Chiên Thập Cẩm</h3>
-                <p>Bò cá tôm viên, phô mai que, xúc xích nóng giòn</p>
-              </div>
-            </a>
-          </article>
+        <div class="usp-i">
+          <span class="usp-n">1</span>
+          <div><b>Giao hàng miễn phí</b><span>Cho đơn từ 100.000đ trong bán kính 3 km</span></div>
+        </div>
+        <div class="usp-i">
+          <span class="usp-n">2</span>
+          <div><b>Pha mới mỗi ly</b><span>Trái cây ép tươi, kem trứng &amp; kem muối đánh mới</span></div>
+        </div>
+        <div class="usp-i">
+          <span class="usp-n">3</span>
+          <div><b>Chọn đường và đá</b><span>Tùy chỉnh size, đường, đá và bánh flan, trân châu</span></div>
         </div>
       </div>
     </section>
 
-    <!-- Dải Số Liệu Đậm -->
-    <section class="nums">
+    <!-- Đồ uống & món nổi bật (.pgrid) -->
+    <section class="sec" id="khuyen-mai" style="padding-bottom:0">
       <div class="wrap">
-        <ul>
-          <li><b data-count="116">116</b><span>món đồ uống &amp; ăn vặt</span></li>
-          <li><b data-count="7">7</b><span>nhóm thực đơn đa dạng</span></li>
-          <li><b data-count="20">20</b><span>nghìn đồng giá nhiều món</span></li>
-          <li><b data-count="100">100</b><span>% pha mới mỗi ngày</span></li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- Ba Gói Combo Nhóm + Slider Số Ly -->
-    <section class="sec sec-packs" id="bang-gia">
-      <div class="wrap">
-        <header class="sh">
-          <h2>Ba gói <em>đặt nhóm</em> theo số ly</h2>
-          <p>Kéo thanh số lượng để ước tính chi phí đặt cho văn phòng, lớp học hoặc buổi tụ họp bạn bè.</p>
-          <a class="more" href="#thuc-don">Xem giá từng món →</a>
-        </header>
-
-        <div class="gs">
-          <label for="gs-home">
-            <span>Số lượng dự kiến</span>
-            <output id="gsOut">10 ly</output>
-          </label>
-          <input id="gs-home" type="range" min="2" max="50" step="1" value="10" aria-label="Số lượng dự kiến">
-          <div class="gs-ticks" aria-hidden="true">
-            <span>2 ly</span><span>15 ly</span><span>25 ly</span><span>38 ly</span><span>50 ly</span>
-          </div>
+        <div class="sec-head c">
+          <span class="eyebrow">Thực đơn nổi bật</span>
+          <h2 class="h2">Những món <em>được gọi nhiều nhất</em></h2>
         </div>
+        <div class="pgrid" id="featuredGrid"></div>
+        <p style="text-align:center;margin-top:30px">
+          <a class="btn btn-ghost" href="#thuc-don">Xem toàn bộ 116 món</a>
+        </p>
+      </div>
+    </section>
 
-        <div class="packs">
-          <article class="pack">
-            <figure><img src="./assets/tra-trai-cay.jpg" alt="Gói Giải Nhiệt" loading="lazy"></figure>
-            <div class="pack-b">
-              <h3>Giải Nhiệt</h3>
-              <p>Phù hợp nhóm thích vị thanh mát: chọn tự do trong 40+ món Trà Trái Cây, Trà Sữa Truyền Thống, Nước Ép, Soda &amp; Sữa Chua.</p>
-              <div class="pack-price"><b>20.000đ</b><span>/ ly · Size M</span></div>
-              <ul>
-                <li><span class="ck">✓</span><span>Trà Đào, Trà Vải, Trà Mãng Cầu, Trà Ổi</span></li>
-                <li><span class="ck">✓</span><span>Nước Ép Dưa Hấu, Cam, Thơm, Rau Má</span></li>
-                <li><span class="ck">✓</span><span>Sữa Chua Lắc &amp; Soda 10 vị</span></li>
-                <li><span class="ck">✓</span><span>Tùy chỉnh đường, đá riêng từng ly</span></li>
-              </ul>
-              <p class="pack-tot">Ước tính cho <em data-g-out>10</em> ly: <b data-p-out="20000">200.000đ</b></p>
-              <a class="btn btn-line" href="https://zalo.me/0937400444" target="_blank" rel="noopener">Đặt gói Giải Nhiệt</a>
-            </div>
-          </article>
-
-          <article class="pack pk-top">
-            <span class="pack-flag">Được chọn nhiều nhất</span>
-            <figure><img src="./assets/tra-sua-kem.jpg" alt="Gói Kem Béo &amp; Đặc Biệt" loading="lazy"></figure>
-            <div class="pack-b">
-              <h3>Kem Béo &amp; Đặc Biệt</h3>
-              <p>Best-seller cho team mê béo mịn: Trà Sữa Kem Trứng, Kem Muối, Kem Phô Mai, Oreo Latte, Trà Dưa Hấu Vải &amp; Chè Flan.</p>
-              <div class="pack-price"><b>25.000đ</b><span>/ ly · Size M</span></div>
-              <ul>
-                <li><span class="ck">✓</span><span>Trà Sữa Kem Trứng, Kem Muối, Phô Mai</span></li>
-                <li><span class="ck">✓</span><span>Trà Dưa Hấu Vải &amp; Trà Trái Cây theo mùa</span></li>
-                <li><span class="ck">✓</span><span>Oreo Latte &amp; Latte Matcha 6 vị</span></li>
-                <li><span class="ck">✓</span><span>Chè Flan Sốt Phô Mai (25k/phần)</span></li>
-              </ul>
-              <p class="pack-tot">Ước tính cho <em data-g-out>10</em> ly: <b data-p-out="25000">250.000đ</b></p>
-              <a class="btn btn-gold" href="https://zalo.me/0937400444" target="_blank" rel="noopener">Đặt gói Kem Béo</a>
-            </div>
-          </article>
-
-          <article class="pack">
-            <figure><img src="./assets/an-vat-combo.jpg" alt="Gói Tụ Họp Trà + Ăn Vặt" loading="lazy"></figure>
-            <div class="pack-b">
-              <h3>Tụ Họp Trà + Ăn Vặt</h3>
-              <p>Trọn bộ vừa uống vừa nhâm nhi cho cả nhóm: 1 ly nước tự chọn + Combo Chiên Thập Cẩm hoặc Bánh Tráng.</p>
-              <div class="pack-price"><b>35.000đ</b><span>/ phần · Tiết kiệm</span></div>
-              <ul>
-                <li><span class="ck">✓</span><span>1 ly Trà Trái Cây / Trà Sữa / Nước Ép</span></li>
-                <li><span class="ck">✓</span><span>Kèm đồ chiên hoặc Bánh Tráng 5 vị</span></li>
-                <li><span class="ck">✓</span><span>Đóng gói riêng gọn gàng, còn nóng giòn</span></li>
-                <li><span class="ck">✓</span><span>Hỗ trợ chia theo nhóm văn phòng</span></li>
-              </ul>
-              <p class="pack-tot">Ước tính cho <em data-g-out>10</em> phần: <b data-p-out="35000">350.000đ</b></p>
-              <a class="btn btn-line" href="https://zalo.me/0937400444" target="_blank" rel="noopener">Đặt gói Tụ Họp</a>
-            </div>
-          </article>
+    <!-- Câu chuyện (.story) -->
+    <section class="sec" id="cau-chuyen">
+      <div class="wrap story">
+        <div class="story-pics">
+          <div class="ratio p1"><img src="./assets/nuoc-ep-dua-hau.jpg" alt="Nước ép dưa hấu tươi mát tại Trà Hấu Hấu" loading="lazy"></div>
+          <div class="ratio p2"><img src="./assets/tra-sua-kem.jpg" alt="Trà sữa kem trứng dừa nướng" loading="lazy"></div>
+          <div class="stamp"><div><b>116</b>món<br>tươi mới</div></div>
         </div>
-      </div>
-    </section>
-
-    <!-- Thực Đơn Đầy Đủ 116 Món (Tương tác Showroom) -->
-    <section class="sec sec-cream" id="thuc-don">
-      <div class="wrap">
-        <header class="sh">
-          <h2>Thực đơn <em>116 món</em> đầy đủ</h2>
-          <p>Lọc theo nhóm hoặc gõ tên món để xem giá và thông tin chi tiết từng ly.</p>
-          <div class="menu-search-wrap">
-            <input type="search" id="menuSearchInput" placeholder="Tìm món (VD: trà đào, kem trứng, bánh tráng)..." aria-label="Tìm kiếm món">
-            <button type="button" id="clearSearchBtn" class="clear-search" hidden aria-label="Xóa">✕</button>
-          </div>
-        </header>
-
-        <div class="category-tabs" id="categoryTabs" role="tablist" aria-label="Danh mục thực đơn"></div>
-        <div id="menuContainer" class="menu-groups"></div>
-      </div>
-    </section>
-
-    <!-- Quy Trình 5 Bước Pha Chế (.run) -->
-    <section class="sec sec-run" id="quy-trinh">
-      <div class="wrap">
-        <header class="sh">
-          <h2>Từ <em>chọn quả</em> đến ly nước</h2>
-          <p>Năm bước chuẩn bị tỉ mỉ mỗi ngày để ly nào cũng tươi ngon như nhau.</p>
-        </header>
-        <ol class="run">
-          <li>
-            <figure><img src="./assets/nuoc-ep-dua-hau.jpg" alt="Chọn trái cây tươi" loading="lazy"><span class="run-t">BƯỚC 1</span></figure>
-            <h3>Chọn trái cây tươi</h3>
-            <p>Dưa hấu, đào, dâu, cam, ổi, cóc được chọn mới mỗi sáng.</p>
-          </li>
-          <li>
-            <figure><img src="./assets/tra-trai-cay.jpg" alt="Ủ trà chuẩn nhiệt" loading="lazy"><span class="run-t">BƯỚC 2</span></figure>
-            <h3>Ủ trà chuẩn nhiệt</h3>
-            <p>Hồng trà và trà lài ủ đúng thời gian để thơm dịu, không chát gắt.</p>
-          </li>
-          <li>
-            <figure><img src="./assets/tra-sua-kem.jpg" alt="Đánh kem trứng &amp; kem muối" loading="lazy"><span class="run-t">BƯỚC 3</span></figure>
-            <h3>Đánh kem tươi mỗi ngày</h3>
-            <p>Kem trứng dừa nướng, kem muối và kem phô mai đánh mịn từng mẻ.</p>
-          </li>
-          <li>
-            <figure><img src="./assets/sua-chua-soda.jpg" alt="Pha theo gu riêng" loading="lazy"><span class="run-t">BƯỚC 4</span></figure>
-            <h3>Pha đúng gu đường đá</h3>
-            <p>Tùy chỉnh độ ngọt, lượng đá, up size L và topping theo yêu cầu.</p>
-          </li>
-          <li>
-            <figure><img src="./assets/an-vat-combo.jpg" alt="Chiên nóng &amp; giao nhanh" loading="lazy"><span class="run-t">BƯỚC 5</span></figure>
-            <h3>Chiên nóng &amp; trao tay</h3>
-            <p>Đồ ăn vặt chiên mới khi có đơn, đóng gói sạch sẽ giao tận nơi.</p>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- 5 Ô Nguyên Liệu & Thế Mạnh (.ptiles) -->
-    <section class="sec sec-part">
-      <div class="wrap">
-        <header class="sh">
-          <h2>Nguyên liệu &amp; món kèm <em>tại quầy</em></h2>
-          <p>Đầy đủ từ trà, sữa, cà phê Sài Gòn đến ăn vặt cho mọi lứa tuổi.</p>
-        </header>
-        <div class="ptiles">
-          <figure><img src="./assets/nuoc-ep-dua-hau.jpg" alt="Trái cây ép tươi" loading="lazy"><figcaption><b>Trái cây ép tươi</b><span>Dưa hấu, cam, thơm, ổi, cóc, táo, lê, dưa lưới ép nguyên chất.</span></figcaption></figure>
-          <figure><img src="./assets/tra-sua-kem.jpg" alt="Kem trứng &amp; kem muối" loading="lazy"><figcaption><b>Kem trứng &amp; kem muối</b><span>Lớp kem sánh mịn béo bùi kết hợp dừa nướng giòn thơm.</span></figcaption></figure>
-          <figure><img src="./assets/tra-trai-cay.jpg" alt="Topping tự chọn" loading="lazy"><figcaption><b>Topping tự chọn</b><span>Bánh Flan +7k, Trân châu đen hoặc trắng +5k.</span></figcaption></figure>
-          <figure><img src="./assets/sua-chua-soda.jpg" alt="Sữa chua &amp; Soda" loading="lazy"><figcaption><b>Sữa chua &amp; Soda</b><span>12 vị sữa chua lắc và 10 vị soda giải nhiệt đồng giá 20k.</span></figcaption></figure>
-          <figure><img src="./assets/an-vat-combo.jpg" alt="Đồ chiên &amp; Bánh tráng" loading="lazy"><figcaption><b>Đồ chiên &amp; Bánh tráng</b><span>Combo chiên 50k–100k, xiên que 20k/2 cây, bánh tráng 10k.</span></figcaption></figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4 Cam Kết (.why) -->
-    <section class="sec sec-why">
-      <div class="wrap">
-        <header class="sh">
-          <h2>Bốn điều <em>Trà Hấu Hấu</em> giữ vững</h2>
-        </header>
-        <div class="why">
-          <article><img src="./assets/hero-drinks.jpg" alt="Giá niêm yết rõ ràng" loading="lazy"><div><h3>Giá niêm yết rõ ràng</h3><p>Mọi món từ 10k đến 35k đều ghi công khai, up size L chỉ +10k không phát sinh.</p></div></article>
-          <article><img src="./assets/tra-trai-cay.jpg" alt="Pha đúng gu từng người" loading="lazy"><div><h3>Pha đúng gu từng người</h3><p>Tùy chọn 100% đến 0% đường, ít đá hoặc riêng đá, đồ nóng không đá.</p></div></article>
-          <article><img src="./assets/tra-sua-kem.jpg" alt="Đồ nóng &amp; cà phê SG" loading="lazy"><div><h3>Đủ món nóng &amp; cà phê</h3><p>Có Trà Lipton, Trà Gừng, Cacao nóng, Latte nóng và Cà phê Sài Gòn.</p></div></article>
-          <article><img src="./assets/an-vat-combo.jpg" alt="Đặt nhanh qua Zalo" loading="lazy"><div><h3>Đặt nhanh qua Zalo</h3><p>Nhắn trực tiếp 0937.400.444 để quầy pha sẵn trước giờ bạn ghé lấy.</p></div></article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Đánh Giá Khách Hàng (.sec-rev) -->
-    <section class="sec sec-rev">
-      <div class="wrap">
-        <header class="sh">
-          <h2>Khách hàng <em>nhận xét</em></h2>
-        </header>
-        <div class="quotes" data-quotes>
-          <div class="quote-stage">
-            <blockquote data-q="0">
-              <span class="stars" aria-label="5 trên 5 sao">★★★★★</span>
-              <p>“Trà Dưa Hấu Vải với Trà Đào uống rất thanh, không bị gắt đường. Nhắn Zalo dặn ít đá là quán làm đúng ý ngay.”</p>
-              <footer><b>Chị Minh Thư</b> · Khách quen mỗi chiều</footer>
-            </blockquote>
-            <blockquote data-q="1" hidden>
-              <span class="stars" aria-label="5 trên 5 sao">★★★★★</span>
-              <p>“Sữa tươi kem trứng dừa nướng 20k mà ngon xỉu, thêm bánh flan béo ngậy. Nhóm mình hay gọi Combo chiên thập cẩm 70k ăn chung.”</p>
-              <footer><b>Bạn Hoàng Nam</b> · Sinh viên</footer>
-            </blockquote>
-            <blockquote data-q="2" hidden>
-              <span class="stars" aria-label="5 trên 5 sao">★★★★★</span>
-              <p>“Bạc xỉu kem trứng 30k đậm vị cà phê, lớp kem mịn. Đặt trước giờ tan làm ghé lấy là có liền không phải đợi.”</p>
-              <footer><b>Chị Ngọc Ánh</b> · Nhân viên văn phòng</footer>
-            </blockquote>
-            <blockquote data-q="3" hidden>
-              <span class="stars" aria-label="5 trên 5 sao">★★★★★</span>
-              <p>“Nước ép dưa hấu với sữa chua việt quất rất tươi, giá học sinh sinh viên mà chất lượng vượt mong đợi.”</p>
-              <footer><b>Anh Quốc Bảo</b> · Khách khu vực gần quán</footer>
-            </blockquote>
-          </div>
-          <div class="quote-tabs">
-            <button type="button" data-q="0" aria-pressed="true"><b>Trà Dưa Hấu Vải</b><span>Chị Minh Thư</span></button>
-            <button type="button" data-q="1" aria-pressed="false"><b>Sữa Tươi Kem Trứng</b><span>Bạn Hoàng Nam</span></button>
-            <button type="button" data-q="2" aria-pressed="false"><b>Bạc Xỉu Kem Trứng</b><span>Chị Ngọc Ánh</span></button>
-            <button type="button" data-q="3" aria-pressed="false"><b>Nước Ép &amp; Sữa Chua</b><span>Anh Quốc Bảo</span></button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Hỏi Đáp (.sec-faq) -->
-    <section class="sec sec-faq" id="hoi-dap">
-      <div class="wrap narrow">
-        <header class="sh">
-          <h2>Hỏi <em>trước khi</em> đặt</h2>
-        </header>
-        <div class="faq">
-          <details>
-            <summary>Quán Trà Hấu Hấu mở cửa mấy giờ?<span>+</span></summary>
-            <p>Quán phục vụ từ 09:00 đến 22:00 tất cả các ngày trong tuần. Bạn có thể ghé trực tiếp hoặc nhắn trước qua Zalo 0937.400.444.</p>
-          </details>
-          <details>
-            <summary>Up Size L và thêm topping tính giá thế nào?<span>+</span></summary>
-            <p>Up Size L cộng thêm 10.000đ/ly cho tất cả các dòng nước. Topping thêm gồm Bánh Flan (+7.000đ), Trân châu đen (+5.000đ) và Trân châu trắng (+5.000đ).</p>
-          </details>
-          <details>
-            <summary>Quán có đồ nóng và cà phê không?<span>+</span></summary>
-            <p>Có. Quán có Cà Phê Đen/Sữa SG (20k), Bạc Xỉu (25k), Bạc Xỉu Kem Trứng/Kem Muối (30k) và nhóm Đồ Nóng gồm Trà Lipton, Trà Gừng, Cacao Nóng, Latte Nóng 4 vị.</p>
-          </details>
-          <details>
-            <summary>Đặt nhóm nhiều ly cho văn phòng hay lớp học có tiện không?<span>+</span></summary>
-            <p>Rất tiện. Bạn chỉ cần chọn gói hoặc gửi danh sách món kèm mức đường/đá từng ly qua Zalo 0937.400.444, quầy sẽ ghi chú rõ trên từng ly để không bị nhầm.</p>
-          </details>
-        </div>
-      </div>
-    </section>
-
-    <!-- Dải CTA Cuối -->
-    <section class="cta" id="lien-he">
-      <div class="wrap">
         <div>
-          <h2>Kể cho Trà Hấu Hấu <em>bạn muốn uống gì</em></h2>
-          <p>Nhắn Zalo hoặc gọi ngay để quầy pha mới và chuẩn bị sẵn cho bạn.</p>
+          <span class="eyebrow">Câu chuyện Trà Hấu Hấu</span>
+          <h2 class="h2">Từ ly dưa hấu ép mát lạnh đến <em>quầy trà bạn yêu</em></h2>
+          <p class="lead" style="margin:24px 0 14px">Trà Hấu Hấu chọn trái cây tươi mỗi sáng, ủ trà chuẩn vị và đánh mới kem trứng dừa nướng, kem muối, kem phô mai để mỗi ly đều đậm đà mà thanh mát.</p>
+          <p class="muted">Từ Trà Đào 20k, Trà Dưa Hấu Vải 25k đến Combo Chiên Thập Cẩm và Bánh Tráng 10k, bạn đều có thể tùy chỉnh độ ngọt, lượng đá và topping theo ý mình.</p>
+          <div class="nums">
+            <div><b>116+</b><span>Món đồ uống &amp; ăn vặt</span></div>
+            <div><b>7</b><span>Nhóm thực đơn</span></div>
+            <div><b>20k</b><span>Đồng giá nhiều món</span></div>
+          </div>
         </div>
-        <div class="btns">
-          <a class="btn btn-ink" href="https://zalo.me/0937400444" target="_blank" rel="noopener">Nhắn Zalo ngay</a>
-          <a class="btn btn-line-d" href="tel:0937400444">☎ 0937.400.444</a>
+      </div>
+    </section>
+
+    <!-- Ba ly bạn nên thử trước (.sig) -->
+    <section class="sec" id="dac-trung" style="padding-top:0">
+      <div class="wrap">
+        <div class="sec-head c">
+          <span class="eyebrow">Bán chạy nhất</span>
+          <h2 class="h2">Ba ly <em>bạn nên thử trước</em></h2>
+        </div>
+        <div class="sig">
+          <article class="sig-card">
+            <span class="tag">Đặc sản quán</span>
+            <img src="./assets/tra-trai-cay.jpg" alt="Trà Dưa Hấu Vải" class="plate" loading="lazy">
+            <h3><a href="#thuc-don" data-open-item="tra-dua-hau-vai">Trà Dưa Hấu Vải</a></h3>
+            <p>Dưa hấu đỏ ngọt mát quyện cùng vải thiều thơm lừng và nền trà thanh dịu.</p>
+            <div class="pr"><span class="price">25.000đ</span></div>
+            <button type="button" class="btn btn-primary btn-sm sig-buy" data-open-item="tra-dua-hau-vai">Chọn mua</button>
+          </article>
+
+          <article class="sig-card">
+            <span class="tag">Best Seller</span>
+            <img src="./assets/tra-sua-kem.jpg" alt="Sữa Tươi Kem Trứng Dừa Nướng" class="plate" loading="lazy">
+            <h3><a href="#thuc-don" data-open-item="st-kem-trung-dua-nuong">Sữa Tươi Kem Trứng Dừa Nướng</a></h3>
+            <p>Sữa tươi béo nhẹ phủ kem trứng nướng mịn màng và dừa nướng giòn thơm.</p>
+            <div class="pr"><span class="price">20.000đ</span></div>
+            <button type="button" class="btn btn-primary btn-sm sig-buy" data-open-item="st-kem-trung-dua-nuong">Chọn mua</button>
+          </article>
+
+          <article class="sig-card">
+            <span class="tag">Mát nhất</span>
+            <img src="./assets/nuoc-ep-dua-hau.jpg" alt="Nước Ép Dưa Hấu" class="plate" loading="lazy">
+            <h3><a href="#thuc-don" data-open-item="ep-dua-hau">Nước Ép Dưa Hấu</a></h3>
+            <p>Dưa hấu đỏ ruột ép nguyên chất mỗi ly, thanh ngọt giải nhiệt tức thì.</p>
+            <div class="pr"><span class="price">20.000đ</span></div>
+            <button type="button" class="btn btn-primary btn-sm sig-buy" data-open-item="ep-dua-hau">Chọn mua</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Thực đơn đầy đủ (.menu) -->
+    <section class="sec" id="thuc-don" style="background:var(--bg2);border-block:1px solid var(--line)">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="eyebrow">Thực đơn đầy đủ</span>
+          <h2 class="h2">Chọn vị bạn thích, <em>đường và đá tùy ý</em></h2>
+        </div>
+
+        <div class="menu">
+          <div>
+            <div class="menu-search-box">
+              <input type="search" id="menuSearchInput" class="input" placeholder="Tìm nhanh (VD: trà đào, kem trứng, sữa chua, bánh tráng)..." aria-label="Tìm kiếm món">
+              <button type="button" id="clearSearchBtn" class="clear-search" hidden aria-label="Xóa tìm kiếm">✕</button>
+            </div>
+
+            <div class="tabs" id="categoryTabs" role="tablist" aria-label="Nhóm đồ uống"></div>
+            <div id="menuContainer" class="menu-list-wrap"></div>
+
+            <p class="menu-note">
+              Giá ly size M. Up Size L +10.000đ · Bánh Flan +7.000đ · Trân châu đen/trắng +5.000đ.
+              <button type="button" class="link-arrow link-btn-inline" id="menuSectionOrigBtn">Xem ảnh menu gốc →</button>
+            </p>
+          </div>
+
+          <aside class="menu-side">
+            <div class="ratio">
+              <img src="./assets/an-vat-combo.jpg" alt="Combo chiên thập cẩm và đồ uống Trà Hấu Hấu" loading="lazy">
+            </div>
+            <div class="side-promo-note">
+              <b>Mẹo đặt nhóm</b>
+              <span>Giỏ hàng tự tách riêng từng cách pha (ít đường, ít đá, thêm flan) để không bị nhầm ly khi đặt nhiều người.</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Không gian / Gallery (.gal) -->
+    <section class="sec" id="khong-gian">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="eyebrow">Bộ sưu tập</span>
+          <h2 class="h2">Tươi mát mỗi ngày,<br><em>trọn vị từ trà đến ăn vặt</em></h2>
+        </div>
+        <div class="gal">
+          <figure class="a">
+            <div class="ratio"><img src="./assets/hero-drinks.jpg" alt="Trà đào, nước ép dưa hấu và sữa tươi trân châu" loading="lazy"></div>
+            <figcaption>Trà trái cây &amp; Nước ép tươi</figcaption>
+          </figure>
+          <figure class="b">
+            <div class="ratio"><img src="./assets/tra-sua-kem.jpg" alt="Trà sữa kem trứng dừa nướng" loading="lazy"></div>
+            <figcaption>Trà sữa kem trứng · Kem muối</figcaption>
+          </figure>
+          <figure class="c">
+            <div class="ratio"><img src="./assets/an-vat-combo.jpg" alt="Combo chiên thập cẩm và bánh tráng" loading="lazy"></div>
+            <figcaption>Combo chiên &amp; Bánh tráng</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Đặt hàng online (.book) -->
+    <section class="sec" id="dat-hang" style="background:var(--bg2);border-top:1px solid var(--line)">
+      <div class="wrap book">
+        <div>
+          <span class="eyebrow">Đặt hàng</span>
+          <h2 class="h2">Đặt hàng online, <em>nhận ngay</em></h2>
+          <p class="lead" style="margin-top:20px">Chọn ly bạn thích, tùy chỉnh size, đường, đá và topping, rồi nhận tại quầy hoặc giao tận nơi. Hỗ trợ xác nhận nhanh qua Zalo 0937.400.444.</p>
+          <ul class="hours">
+            <li><span>Thứ Hai đến Chủ nhật</span><span>09:00–22:00</span></li>
+            <li><span>Miễn phí giao hàng</span><span>Đơn từ 100.000đ</span></li>
+          </ul>
+          <div class="addr">
+            <div>
+              <svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              <span><b>Hotline &amp; Zalo</b>0937.400.444</span>
+            </div>
+            <div>
+              <svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg>
+              <span><b>Giao tận nơi</b>Bán kính 3 km · 20–30 phút</span>
+            </div>
+          </div>
+        </div>
+        <div>
+          <ol class="steps">
+            <li><b>Chọn ly bạn thích</b><span>Xem thực đơn 116 món và bấm "Chọn mua".</span></li>
+            <li><b>Tùy chỉnh theo ý</b><span>Size M/L, mức đường, mức đá, bánh flan &amp; trân châu.</span></li>
+            <li><b>Nhận tại quầy hoặc giao tận nơi</b><span>Miễn phí giao đơn từ 100.000đ, chọn khung giờ nhận tiện lợi.</span></li>
+          </ol>
+          <p style="margin-top:26px;display:flex;flex-wrap:wrap;gap:12px;">
+            <a class="btn btn-primary" href="#thuc-don">Đặt hàng ngay</a>
+            <button type="button" class="btn btn-ghost" id="ctaOpenCartBtn">Xem giỏ hàng</button>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Khách nói gì (.quotes) -->
+    <section class="sec">
+      <div class="wrap">
+        <div class="sec-head c">
+          <span class="eyebrow">Khách nói gì</span>
+          <h2 class="h2">Những <em>lời khen</em> làm chúng tôi vui</h2>
+        </div>
+        <div class="quotes">
+          <figure class="quote">
+            <div class="st" aria-label="5 trên 5 sao">★★★★★</div>
+            <blockquote><p>“Trà Dưa Hấu Vải với Trà Đào uống rất thanh, không bị gắt đường. Đặt 4 ly kèm bánh tráng chấm bơ trên web ghi rõ từng ly rất tiện.”</p></blockquote>
+            <figcaption class="by"><img src="./assets/logo-hau-hau.jpg" alt="Ngọc Anh" class="q-av"><span>Ngọc Anh · Khách quen</span></figcaption>
+          </figure>
+          <figure class="quote">
+            <div class="st" aria-label="5 trên 5 sao">★★★★★</div>
+            <blockquote><p>“Sữa tươi kem trứng dừa nướng 20k mà ngon xỉu, thêm bánh flan béo ngậy. Đặt trước qua web, ghé quầy lấy là có ly ngay.”</p></blockquote>
+            <figcaption class="by"><img src="./assets/logo-hau-hau.jpg" alt="Minh Thư" class="q-av"><span>Minh Thư · Sinh viên</span></figcaption>
+          </figure>
+          <figure class="quote">
+            <div class="st" aria-label="5 trên 5 sao">★★★★★</div>
+            <blockquote><p>“Đặt 10 ly cho cả phòng kèm Combo chiên thập cẩm chỉ mất một phút. Trà đào mát, Bạc xỉu kem trứng đậm vị.”</p></blockquote>
+            <figcaption class="by"><img src="./assets/logo-hau-hau.jpg" alt="Hoàng Nam" class="q-av"><span>Hoàng Nam · Dân văn phòng</span></figcaption>
+          </figure>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Chân trang Editorial -->
-  <footer class="foot">
+  <footer class="site-ft">
     <div class="wrap">
-      <div class="foot-top">
-        <p class="foot-big">Ly trà của bạn,<br><em>tươi mát mỗi ngày.</em></p>
-        <a class="btn btn-gold btn-big" href="https://zalo.me/0937400444" target="_blank" rel="noopener">Đặt qua Zalo →</a>
-      </div>
-
-      <div class="foot-g">
+      <div class="ft-grid">
         <div>
-          <div class="foot-brand-row">
-            <img src="./assets/logo-hau-hau.jpg" alt="Logo cô gái Trà Hấu Hấu" class="footer-logo-img">
-            <div>
-              <h2>Trà Hấu Hấu</h2>
-              <p>Hấu Hấu · Đồ uống &amp; Ăn vặt</p>
-            </div>
-          </div>
-          <ul style="margin-top:12px;">
-            <li>Mở cửa: 09:00 – 22:00 hàng ngày</li>
-            <li>Pha mới từng ly · Nhận tại quầy &amp; Giao tận nơi</li>
-          </ul>
+          <a class="logo" href="#top" style="margin-bottom:16px">
+            <span class="logo-row">
+              <img src="./assets/logo-hau-hau.jpg" alt="Logo Trà Hấu Hấu" class="logo-pic">
+              <span class="logo-txt">
+                <span>Trà Hấu Hấu</span>
+                <small>Trà tươi · Trà sữa · Ăn vặt</small>
+              </span>
+            </span>
+          </a>
+          <p>Trà Hấu Hấu: trà trái cây tươi, trà sữa kem trứng, nước ép dưa hấu, sữa chua và đồ ăn vặt mỗi ngày. Đặt hàng online, nhận tại quầy hoặc giao tận nơi.</p>
+          <p class="ft-soc">
+            <a href="https://zalo.me/0937400444" target="_blank" rel="noopener">Zalo 0937.400.444</a>
+            <button type="button" class="ft-btn-link" id="footerMenuImgBtn">Xem menu gốc</button>
+          </p>
         </div>
         <div>
-          <h2>Nhóm món</h2>
+          <p class="ft-h">Khám phá</p>
           <ul>
-            <li><a href="#thuc-don" data-cat-jump="tra-trai-cay">Trà Trái Cây Tươi</a></li>
-            <li><a href="#thuc-don" data-cat-jump="tra-sua">Trà Sữa &amp; Chè Flan</a></li>
-            <li><a href="#thuc-don" data-cat-jump="sua-tuoi-latte">Sữa Tươi · Cacao · Latte</a></li>
-            <li><a href="#thuc-don" data-cat-jump="nuoc-ep-sua-chua">Nước Ép &amp; Sữa Chua</a></li>
-            <li><a href="#thuc-don" data-cat-jump="an-vat">Ăn Vặt Hấu Hấu</a></li>
+            <li><a href="#cau-chuyen">Câu chuyện</a></li>
+            <li><a href="#thuc-don">Thực đơn (116 món)</a></li>
+            <li><a href="#khong-gian">Hình ảnh</a></li>
+            <li><a href="#dat-hang">Đặt hàng</a></li>
           </ul>
         </div>
         <div>
-          <h2>Thông tin</h2>
+          <p class="ft-h">Giờ mở cửa</p>
           <ul>
-            <li><a href="#bo-suu-tap">Năm nhóm hương vị</a></li>
-            <li><a href="#bang-gia">Combo nhóm theo khách</a></li>
-            <li><a href="#quy-trinh">Quy trình pha chế</a></li>
-            <li><a href="#hoi-dap">Hỏi đáp</a></li>
-            <li><button type="button" class="footer-link-btn" id="footerMenuImgBtn">Xem ảnh menu gốc</button></li>
+            <li>Thứ Hai – Chủ nhật: 09:00–22:00</li>
+            <li>Up Size L: +10.000đ</li>
+            <li>Bánh Flan: +7.000đ</li>
+            <li>Trân châu đen/trắng: +5.000đ</li>
           </ul>
         </div>
         <div>
-          <h2>Liên hệ</h2>
-          <p><a class="foot-tel" href="tel:0937400444">0937.400.444</a></p>
-          <p style="margin-top:8px;"><a href="https://zalo.me/0937400444" target="_blank" rel="noopener">Zalo: zalo.me/0937400444</a></p>
+          <p class="ft-h">Liên hệ</p>
+          <ul>
+            <li><a href="tel:0937400444">0937.400.444</a></li>
+            <li><a href="https://zalo.me/0937400444" target="_blank" rel="noopener">zalo.me/0937400444</a></li>
+            <li>Miễn phí giao đơn từ 100.000đ</li>
+          </ul>
         </div>
       </div>
-      <p class="foot-note">© 2027 Trà Hấu Hấu. Thiết kế dựa trên thực đơn chính thức của quán.</p>
+      <div class="ft-bot foot-note">© 2027 Trà Hấu Hấu. Mọi quyền được bảo lưu.</div>
     </div>
   </footer>
 
-  <!-- Nút liên hệ nổi -->
-  <div class="floats">
-    <a class="fl fl-call" href="tel:0937400444" aria-label="Gọi 0937.400.444">☎</a>
-    <a class="fl fl-zalo" href="https://zalo.me/0937400444" target="_blank" rel="noopener" aria-label="Nhắn Zalo">Zalo</a>
-  </div>
+  <!-- Nút gọi nổi (Bobo Tea style) -->
+  <a class="call show" href="tel:0937400444" aria-label="Gọi đặt hàng">
+    <svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+    <span>Đặt hàng: 0937.400.444</span>
+  </a>
+  <button type="button" class="to-top" id="toTopBtn" aria-label="Lên đầu trang">
+    <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 7-7 7 7M12 19V5"></path></svg>
+  </button>
 
-  <!-- Product Spotlight Modal -->
-  <div class="modal-backdrop" id="spotlightModal" hidden role="dialog" aria-modal="true" aria-labelledby="spotTitle">
-    <div class="modal-panel spotlight-panel">
-      <button type="button" class="modal-close" data-close-modal="spotlightModal" aria-label="Đóng">✕</button>
-      <div class="spotlight-grid">
-        <div class="spotlight-media">
-          <img id="spotImg" src="" alt="">
-          <span class="spotlight-badge" id="spotBadge" hidden></span>
-        </div>
-        <div class="spotlight-info">
-          <span class="cust-cat" id="spotGroup"></span>
-          <h3 id="spotTitle"></h3>
-          <div class="spotlight-price" id="spotPrice"></div>
-          <p class="spotlight-desc" id="spotDesc"></p>
-          <div class="spotlight-specs" id="spotSpecs"></div>
-          <div class="spotlight-actions">
-            <a href="https://zalo.me/0937400444" target="_blank" rel="noopener" class="btn btn-gold">Đặt qua Zalo · 0937.400.444</a>
-            <a href="tel:0937400444" class="btn btn-line">Gọi 0937.400.444</a>
+  <!-- Modal Tùy Chỉnh Ly (.optdlg) -->
+  <div class="modal-backdrop" id="customizerModal" hidden role="dialog" aria-modal="true" aria-labelledby="custTitle">
+    <div class="optdlg">
+      <div class="optdlg-h">
+        <div style="display:flex;gap:14px;align-items:center;">
+          <img id="custImg" src="" alt="" style="width:68px;height:68px;border-radius:16px;object-fit:cover;">
+          <div>
+            <small id="custCat" style="color:var(--brand);font-weight:800;text-transform:uppercase;font-size:12px;"></small>
+            <h3 id="custTitle" style="font-size:24px;"></h3>
+            <strong id="custBasePrice" class="price" style="font-size:18px;"></strong>
           </div>
         </div>
+        <button type="button" class="optdlg-x" data-close-modal="customizerModal" aria-label="Đóng">×</button>
       </div>
+
+      <p id="custDesc" class="muted" style="font-size:14.5px;margin-bottom:16px;"></p>
+
+      <div id="custOptionsContainer"></div>
+
+      <div class="field" style="margin-top:10px;">
+        <label for="custNote">Ghi chú cho quầy (không bắt buộc)</label>
+        <input type="text" id="custNote" class="input" maxlength="100" placeholder="VD: Bỏ riêng đá, không lấy tương ớt...">
+      </div>
+
+      <div class="pdp-buy">
+        <div class="qty" aria-label="Số lượng">
+          <button type="button" id="custQtyMinus" aria-label="Giảm">−</button>
+          <span class="qty-n" id="custQtyVal">1</span>
+          <button type="button" id="custQtyPlus" aria-label="Tăng">+</button>
+        </div>
+        <button type="button" class="btn btn-primary" id="custAddBtn" style="flex:1;">Thêm vào giỏ · 20.000đ</button>
+        <button type="button" class="btn btn-ghost" id="custBuyNowBtn">Mua ngay</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cart & Checkout Modal -->
+  <div class="modal-backdrop" id="cartModal" hidden role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+    <div class="optdlg cart-dlg">
+      <div class="optdlg-h">
+        <div>
+          <h3 id="cartTitle" style="font-size:26px;">Giỏ hàng Trà Hấu Hấu</h3>
+          <small class="muted">Tách riêng từng cách pha của cùng một món</small>
+        </div>
+        <button type="button" class="optdlg-x" data-close-modal="cartModal" aria-label="Đóng">×</button>
+      </div>
+      <div id="cartBody"></div>
     </div>
   </div>
 
   <!-- Menu Gốc Lightbox -->
   <div class="modal-backdrop" id="menuImgModal" hidden role="dialog" aria-modal="true" aria-labelledby="menuImgTitle">
-    <div class="modal-panel menu-img-panel">
-      <div class="menu-img-head">
-        <h3 id="menuImgTitle">Menu gốc Trà Hấu Hấu · Zalo 0937.400.444</h3>
-        <button type="button" class="modal-close" data-close-modal="menuImgModal" aria-label="Đóng">✕</button>
+    <div class="optdlg" style="width:min(94vw,860px);">
+      <div class="optdlg-h">
+        <h3 id="menuImgTitle" style="font-size:22px;">Menu gốc Trà Hấu Hấu · Zalo 0937.400.444</h3>
+        <button type="button" class="optdlg-x" data-close-modal="menuImgModal" aria-label="Đóng">×</button>
       </div>
-      <div class="menu-img-scroll">
-        <img src="./assets/menu-goc.jpg" alt="Bảng menu gốc của quán Trà Hấu Hấu">
+      <div style="overflow:auto;max-height:74vh;border-radius:16px;">
+        <img src="./assets/menu-goc.jpg" alt="Menu gốc Trà Hấu Hấu">
       </div>
     </div>
   </div>
 
-  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="./data.js"></script>
   <script src="./app.js"></script>
