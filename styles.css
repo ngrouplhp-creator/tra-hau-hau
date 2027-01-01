@@ -1,20 +1,20 @@
 :root {
-  --bg: #fbf4ec;
-  --bg-soft: #f5ebe0;
+  --bg: #f2f9f4;
+  --bg-soft: #e2f0e6;
   --surface: #ffffff;
-  --surface-pink: #fdf2f4;
-  --surface-green: #eef7f1;
-  --ink: #2c1b18;
-  --ink-muted: #6e5a55;
-  --brand: #c42847;
-  --brand-hover: #a71e3a;
-  --brand-soft: rgba(196, 40, 71, 0.1);
-  --green: #1f6f4a;
-  --green-soft: rgba(31, 111, 74, 0.12);
-  --border: #eadcd0;
-  --shadow-sm: 0 4px 16px rgba(44, 27, 24, 0.05);
-  --shadow-md: 0 12px 32px rgba(44, 27, 24, 0.09);
-  --shadow-lg: 0 24px 56px rgba(44, 27, 24, 0.16);
+  --surface-pink: #e7f5eb;
+  --surface-green: #d8efe0;
+  --ink: #182b20;
+  --ink-muted: #4f6959;
+  --brand: #2a8c57;
+  --brand-hover: #1f7044;
+  --brand-soft: rgba(42, 140, 87, 0.12);
+  --green: #1b6b42;
+  --green-soft: rgba(27, 107, 66, 0.12);
+  --border: #d3e5d8;
+  --shadow-sm: 0 4px 16px rgba(24, 43, 32, 0.05);
+  --shadow-md: 0 12px 32px rgba(24, 43, 32, 0.09);
+  --shadow-lg: 0 24px 56px rgba(24, 43, 32, 0.16);
   --radius-sm: 14px;
   --radius-md: 20px;
   --radius-lg: 28px;
@@ -67,7 +67,7 @@ button, input {
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(251, 244, 236, 0.92);
+  background: rgba(242, 249, 244, 0.92);
   backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--border);
 }
@@ -92,9 +92,9 @@ button, input {
   height: 48px;
   border-radius: 50%;
   overflow: hidden;
-  background: #fdf2f4;
+  background: #e7f5eb;
   border: 2px solid var(--brand);
-  box-shadow: 0 4px 12px rgba(196, 40, 71, 0.22);
+  box-shadow: 0 4px 12px rgba(42, 140, 87, 0.22);
   flex-shrink: 0;
   display: grid;
   place-items: center;
@@ -414,7 +414,7 @@ button, input {
   cursor: pointer;
   box-shadow: var(--shadow-sm);
   border: 1px solid var(--border);
-  background: #2c1b18;
+  background: #182b20;
 }
 
 .collection-card img {
@@ -431,7 +431,7 @@ button, input {
 .collection-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(44, 27, 24, 0.06) 25%, rgba(44, 27, 24, 0.86) 100%);
+  background: linear-gradient(180deg, rgba(24, 43, 32, 0.06) 25%, rgba(24, 43, 32, 0.86) 100%);
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
@@ -927,8 +927,8 @@ button, input {
 
 /* Footer */
 .site-footer {
-  background: #2c1b18;
-  color: #f4e8de;
+  background: #173324;
+  color: #e6f2ea;
   padding: 48px 0 24px;
 }
 
@@ -937,7 +937,7 @@ button, input {
   grid-template-columns: 1.3fr 1fr 1fr 1fr;
   gap: 28px;
   padding-bottom: 30px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
 }
 
 .footer-brand-row {
@@ -951,9 +951,9 @@ button, input {
   height: 54px;
   border-radius: 50%;
   object-fit: cover;
-  border: 2px solid #f2a7b4;
+  border: 2px solid #9be0b7;
   flex-shrink: 0;
-  background: #fdf2f4;
+  background: #e7f5eb;
 }
 
 .footer-brand strong {
@@ -965,12 +965,12 @@ button, input {
 
 .footer-brand span {
   font-size: 0.82rem;
-  color: #f2a7b4;
+  color: #9be0b7;
 }
 
 .footer-desc {
   font-size: 0.86rem;
-  color: #d3c2b8;
+  color: #bfd7c8;
   margin-top: 10px;
 }
 
@@ -988,7 +988,7 @@ button, input {
   flex-direction: column;
   gap: 8px;
   font-size: 0.86rem;
-  color: #d3c2b8;
+  color: #bfd7c8;
 }
 
 .site-footer a:hover,
@@ -1001,7 +1001,7 @@ button, input {
   background: none;
   border: 0;
   padding: 0;
-  color: #f2a7b4;
+  color: #9be0b7;
   font-size: inherit;
   cursor: pointer;
   font-weight: 600;
@@ -1010,7 +1010,7 @@ button, input {
 .footer-bottom {
   padding-top: 18px;
   font-size: 0.8rem;
-  color: #b7a499;
+  color: #9db9a8;
   text-align: center;
 }
 
